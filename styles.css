@@ -1,0 +1,1687 @@
+/*/////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*importation de police d'écriture depuis Dafont*/
+@font-face {
+    font-family: 'police-logo';
+    src: url('azonix/Azonix.otf') format('opentype');
+    /*pour les polices en .otf*/
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'police-txt';
+    src: url('tt_octosquares/TT\ Octosquares\ Trial\ Condensed\ ExtraLight.ttf') format('truetype');
+    /*pour celles .ttf*/
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'police-menu';
+    src: url('tt_octosquares/TT\ Octosquares\ Trial\ Bold.ttf') format('truetype');
+    /*pour celles .ttf*/
+    font-weight: normal;
+    font-style: normal;
+}
+
+/*/////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden
+}
+
+@media (max-width:1998px) {
+    body {
+        margin: 0px;
+        padding: 0px;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+
+    }
+
+    main {
+        /* background-color: #ffffff;*/
+        /* background-image: url(https://img.freepik.com/vecteurs-libre/fond-monochrome-blanc-style-papier_23-2149023491.jpg?semt=ais_hybrid);*/
+        /* background-image:url("/images/backspace.webp");*/
+        background-repeat: repeat;
+        background-color: rgb(237, 233, 233);
+        /* background: linear-gradient(to right, transparent, mistyrose),
+            url("images/Hubble\ images\ 4k.mp4");*/
+        /* background-size: cover;*/
+        /*background: linear-gradient(to right,
+            rgb(13, 13, 62) 0%,
+            white 18%,
+            white 82%,
+            rgb(9, 9, 56) 100%);*/
+        /* background: linear-gradient(to right, transparent, mistyrose),
+        url("images/Hubble\ images\ 4k.mp4");*/
+    }
+}
+
+/*ASIDE = Nav secondaire page produit*/
+/*///////////////////////////////////////////////////////////////////////////*/
+@media (max-width:1998px) {
+    aside {
+        width: 100%;
+        background-color: #091835;
+        height: 50px;
+
+    }
+
+    aside .navsec {
+        display: flex;
+        width: 100%;
+        height: 50px;
+    }
+
+    aside .navsec ul {
+        display: flex;
+        margin: 0 0 0 0;
+        padding-left: 0;
+        width: 100%;
+        height: 50px;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    aside .navsec ul li {
+        display: inline;
+        margin-left: 2%;
+    }
+
+    aside .navsec ul li a {
+        font-size: 30px;
+        text-decoration: none;
+        color: #ef962f;
+        font-family: 'police-txt', sans-serif;
+    }
+}
+
+@media (max-width: 998px) {
+    aside .navsec ul li a {
+        font-size: 22px;
+    }
+
+    aside .navsec ul li {
+        margin-left: 4%;
+    }
+
+    aside .navsec ul {
+        border-top: 2px solid white;
+    }
+}
+
+
+/*/////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*NAVBAR PC*/
+@media (max-width: 1998px) {
+    header nav {
+        background-color: #18243A;
+        height: 130px;
+        display: flex;
+        width: 100%;
+    }
+
+    .logo h1 a {
+        /*font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;*/
+        font-size: 50px;
+        color: #E9CF60;
+        font-family: 'Police-logo';
+        text-decoration: none;
+
+    }
+
+    .logo {
+        justify-content: center;
+        width: 20%;
+        display: flex;
+        align-items: center;
+        margin-left: 1%;
+
+    }
+
+    .menu-ligne ul li a {
+        font-size: 40px;
+        text-decoration: none;
+        margin-left: 1%;
+        color: #E9CF60;
+        font-family: 'police-menu', sans-serif;
+    }
+
+    .menu-ligne ul li a span {
+        font-size: 35px;
+    }
+
+    .menu-ligne ul li {
+        display: inline;
+        margin-left: 1%;
+        color: #E9CF60;
+        width: 100%;
+    }
+
+    .menu-ligne {
+        display: flex;
+        width: 80%;
+        height: 100%;
+        text-align: right;
+        margin-right: 1%;
+        align-items: center;
+    }
+
+    .menu-ligne ul {
+        list-style: none;
+        width: 100%;
+    }
+}
+
+/*////////////////////////////////////////////////////*/
+/*NAVBAR version smartphone*/
+@media (max-width: 998px) {
+    header {
+        width: 100%;
+        height: 230px;
+    }
+
+    header nav {
+
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+        height: 100%;
+        /*  padding-bottom: 70px;*/
+    }
+
+    .logo h1 {
+        margin: 0;
+    }
+
+
+    .menu-ligne ul {
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        width: 100%;
+    }
+
+    .menu-ligne ul li {
+        margin: 0;
+        text-align: center;
+        width: 100%;
+        border-top: 2px solid white;
+    }
+
+    .menu-ligne ul li a {
+        font-size: 28px;
+    }
+
+    .menu-ligne ul li a span {
+        font-size: 24px;
+    }
+
+    .menu-ligne {
+        width: 100%;
+    }
+
+
+}
+
+/*/////////////////////////////////////////////////////////////////////////////*/
+/* PAGE PRODUIT PC*/
+@media (max-width: 1998px) {
+    main #t-produit {
+        display: flex;
+        margin-top: 0;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        background-color: rgb(247, 244, 244);
+    }
+
+    main #t-produit h1 {
+        display: block;
+        border-bottom: 2px solid black;
+        font-size: 45px;
+        font-family: 'police-menu', sans-serif;
+        padding-bottom: 8px;
+        text-align: center;
+    }
+
+    .grille {
+        display: flex;
+        margin-top: 0%;
+        justify-content: center;
+        margin-bottom: 0%;
+    }
+
+    main .grille .pd-grille div a img {
+        border-radius: 12px;
+        width: 100%;
+        margin-top: 5%;
+    }
+
+    main .grille .pd-grille .oui {
+        margin: 5%;
+        width: 30%;
+        height: auto;
+        /* border-right: 3px solid rgb(0, 0, 0);
+        border-left: 3px solid rgb(0, 0, 0);
+        border-top: 3px solid rgb(0, 0, 0);
+        border-bottom: 3px solid rgb(0, 0, 0);
+        border-radius: 25px;*/
+    }
+
+    main .grille .pd-grille p {
+        text-align: center;
+        margin-top: 0;
+    }
+
+    main .grille .pd-grille .oui h1 {
+        text-align: center;
+        font-family: 'police-txt', sans-serif;
+        color: #36378D;
+    }
+
+    main .grille .pd-grille .oui img {
+        height: 70%;
+    }
+
+    main .grille .pd-grille {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        width: 80%;
+        /*   border-right: 3px solid rgb(0, 0, 0);
+        border-left: 3px solid rgb(0, 0, 0);
+        border-top: 3px solid rgb(0, 0, 0);
+        border-bottom: 3px solid rgb(0, 0, 0);*/
+
+    }
+
+    main .grille .pd-grille a {
+        text-decoration: none;
+        color: #18243A;
+        width: 449px;
+        height: 337px;
+    }
+
+    main .grille .pd-grille div a h2 {
+        display: flex;
+        font-size: 30px;
+        justify-content: center;
+        text-align: center;
+        width:100%;
+        font-family: 'police-txt';
+    }
+}
+
+/*/////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*PRODUIT VERSION SMARTPHONE*/
+@media (max-width: 998px) {
+    main .grille .pd-grille {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        width: 100%;
+        border: none;
+    }
+
+    main .grille .pd-grille .oui {
+        width: 90%;
+        border-bottom: 1px solid black;
+    }
+    main .grille .pd-grille .oui img{
+        height:70%;
+      
+    }
+
+    main .grille .pd-grille div a h2 {
+        font-size: 20px;
+        font-family: 'police-txt';
+    }
+
+    main .grille .pd-grille .oui h1 {
+        font-size: 20px;
+    }
+
+    main #t-produit h1 {
+        border-bottom: 2px solid black;
+        font-size: 28px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-align: center;
+        margin-top:5%;
+    }
+    main #t-produit{
+        background-color:rgb(237, 233, 233);
+    }
+
+}
+
+/*//////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*//////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*PAGE AVIS */
+/*menu deroulant pour choisir la boutique*/
+@media (max-width:1998px) {
+    .dropdown-container {
+        font-family: Arial, sans-serif;
+        margin: 0px;
+
+    }
+
+    /* Style de l'étiquette */
+    label {
+        font-size: 16px;
+        font-family: 'police-menu', sans-serif;
+
+    }
+
+    .option {
+        font-family: 'police-menu', sans-serif;
+    }
+
+    select {
+        padding: 8px 12px;
+        margin-top: 15px;
+        margin-bottom: 15px;
+        width: 100%;
+        font-size: 16px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        cursor: pointer;
+        outline: none;
+    }
+
+    select:hover {
+        border-color: #007BFF;
+    }
+    select:focus {
+        border-color: #007BFF;
+        box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    }
+
+    /* encadré pour saisir texte*/
+    .avis-container {
+        width: 80%;
+        padding: 20px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        background-color: #fff;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        margin-top:5%;
+        
+    }
+
+    .avis-container h3 {
+        margin-top: 0;
+        margin-bottom: 10px;
+        font-size: 18px;
+    }
+
+    .avis-container textarea {
+        width: 95%;
+        height: 100px;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        resize: none;
+        font-family: 'police-txt', sans-serif;
+        color: #1100ff;
+    }
+
+    .avis-container button {
+        margin-top: 10px;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 4px;
+        background-color: #18243A;
+        color: white;
+        cursor: pointer;
+    }
+
+    .avis-container button:hover {
+        background-color: #18243A;
+    }
+
+    /*///////////////////////////*/
+    main .main-avis {
+        width: 90%;
+        height: auto;
+        display: flex;
+        margin-left: 5%;
+        margin-bottom: 2%;
+    }
+
+    main .main-avis img {
+        border-radius: 18px;
+        width: fit-content;
+    }
+
+    main .main-avis h1 {
+        font-size: 20px;
+        margin-left: 1%;
+        margin-top: 2%;
+        border-radius: 12px;
+        width: 80%;
+    }
+
+    main .main-avis .avis-avis {
+        margin-top: 4%;
+        height: auto;
+        width: 50%;
+
+    }
+
+    main .main-avis .avis-avis img {
+        margin-top: 4%;
+        width: 85%;
+    }
+
+    main .main-avis .avis-txt {
+        width: 50%;
+        height: auto;
+        margin-top: 4%;
+    }
+
+    main .main-avis .avis-uti {
+        margin-top: 5%;
+        background-color: white;
+        border-radius: 25px;
+        padding-bottom: 20px;
+        padding-top: 20px;
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+
+    main .main-avis .avis-uti p strong {
+        font-size: 31px;
+        width: 60%;
+        text-align: justify;
+    }
+
+    main .main-avis .avis-uti p {
+        font-size: 30px;
+        border-bottom: 1px solid black;
+        text-align: justify;
+    }
+
+    main .main-avis .avis-uti .txt {
+        font-size: 18px;
+        margin: 0;
+        font-family: 'police-txt', sans-serif;
+    }
+
+    .etoile span {
+        margin-left: 0%;
+        color: #E9CF60;
+        font-size: 50px;
+    }
+
+    .etoile {
+        margin: 0%;
+    }
+}
+
+/*//////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*page avis smartphone*/
+@media (max-width: 998px) {
+
+    main .avis {
+        padding-bottom:5%;
+    }
+    main .main-avis {
+        flex-direction: column;
+    }
+
+    main .main-avis .avis-avis,
+    main .main-avis .avis-txt {
+        width: 100%;
+    }
+
+    main .main-avis .avis-avis img {
+        width: 100%;
+    }
+
+    main .main-avis .avis-avis {
+        width: 90%;
+        /* Rend les images responsives */
+        height: auto;
+        justify-content: center;
+    }
+
+    main .main-avis h1 {
+        margin-top: 0%;
+
+    }
+
+    main .main-avis .avis-uti .txt p {
+        font-size: 14px;
+    }
+
+    .etoile span {
+
+        font-size: 40px;
+    }
+
+    .avis-container {
+        width: 98%;
+    }
+
+    main .main-avis .avis-avis img {
+        margin-top: 4%;
+        width: 100%;
+    }
+
+    main .main-avis h1 {
+        width: 100%;
+    }
+    .etoile span {
+        margin-top:5%;
+    }
+
+    .etoile {
+        margin: 0%;
+    }
+
+
+}
+
+/*//////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*//////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*page shop pc */
+@media (max-width:1998px) {
+    .vid-top {
+        width: 100%;
+        height: 300px;
+    }
+
+    .vid-top video {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .vid {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .vid video {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .overlay {
+        display: flex;
+        position: absolute;
+        font-size: 24px;
+        font-weight: bold;
+        background-color: rgba(0, 0, 0, 0.3);
+        border-radius: 5px;
+        justify-content: center;
+        align-items: center;
+        margin-top: 5%;
+
+    }
+
+    .vid .overlay {
+        width: 50%;
+    }
+
+    .vid-top .overlay {
+        width: 100%;
+    }
+
+    .overlay a {
+        text-decoration: none;
+        color: white;
+    }
+
+    .overlay h1 {
+        font-size: 35px;
+        text-align: center;
+    }
+
+
+    .vid .left,
+    .vid .right {
+        display: flex;
+        width: 50%;
+    }
+}
+
+@media (max-width:998px) {
+    .overlay h1 {
+        font-size: 23px;
+    }
+}
+
+/*//////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*//////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*produit détaillé pc*/
+@media (max-width:1998px) {
+    .img-pd {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        padding-top: 25px;
+        padding-bottom: 25px;
+        height: 700px;
+        
+
+    }
+
+    .produit {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 45%;
+    }
+
+    .produit img {
+        max-width: 90%;
+        height: auto;
+        border-radius: 25px;
+    }
+   
+
+    .description {
+        width: 45%;
+        background-color: white;
+        border-radius: 25px;
+        height: auto;
+        /* margin-top: 90px; */
+        display: flex;
+        flex-direction: column;
+        /* justify-content: center; */
+        align-items: center;
+    }
+
+    .description h1 {
+        font-size: 28px;
+        color: #333;
+        text-align: center;
+        font-family: 'police-menu';
+        width:80%;
+    }
+
+    .description p {
+        font-size: 16px;
+        height: auto;
+        color: #555;
+        font-family: 'police-txt', sans-serif;
+        width: 70%;
+        margin-left: 0%;
+        text-align: justify;
+    }
+
+    .description ul {
+        list-style-type: square;
+        width: 80%;
+        height: auto;
+    }
+
+    .description ul li {
+        margin-bottom: 0px;
+        font-size: 16px;
+        color: #666;
+        font-family: 'police-txt';
+        margin-left: 5%;
+    }
+
+    .description .price {
+        font-size: 20px;
+        font-family: 'police-menu', sans-serif;
+        color: #e63946;
+    }
+
+    .btn {
+        background-color: #18243A;
+        width: 50%;
+        height:35px;
+        margin-left: 0%;
+        color: white;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+    }
+
+    .btn:hover {
+        background-color: #18243a98;
+        transform: scale(1.05);
+    }
+}
+
+@media (max-width: 998px) {
+    .img-pd {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: auto;
+        width: 100%;
+    }
+
+    .produit {
+        width: 90%;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .produit h2 {
+        padding-bottom:5%;
+    }
+
+    .produit img {
+        max-width: 100%;
+        height:auto;
+    }
+
+    main .img-pd .produit h2 {
+        font-size: 24px;
+        text-align: center;
+    }
+    
+
+    .description {
+        width: 85%;
+        height: auto;
+        margin-top: 20px;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .description h1 {
+        font-size: 20px;
+        text-align: center;
+        padding-top:5%;
+    }
+
+    .description p {
+        font-size: 14px;
+        width: 90%;
+        margin-left: 0;
+        text-align: justify;
+        padding-top:5%;
+    }
+
+    .description ul {
+        width: 100%;
+        padding-top: 10%;
+        margin-left:20%;
+    }
+
+    .description ul li {
+        font-size: 14px;
+        margin-left: 0;
+    }
+
+    .description .price {
+        padding-top:5%;
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .btn {
+        width: 80%;
+        margin: 10px auto;
+        padding: 10px 20px;
+    }
+}
+
+/*//////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+
+/*footer pc*/
+@media (max-width:1998px) {
+    footer .resp-foot {
+        display: flex;
+        flex-direction: row;
+        height: fit-content +10px;
+        width: 100%;
+    }
+
+    footer .resp-foot .cood {
+        height: 180px;
+        width: 50%;
+        background-color: #18243A;
+        /*  border-right: 3px double #ffffff;*/
+        border-bottom: 3px double #ffffff;
+        ;
+    }
+
+    footer .resp-foot .tel {
+        background-color: #18243A;
+        height: 180px;
+        width: 50%;
+        border-bottom: 3px double #ffffff;
+        display: flex;
+        align-items: center;
+    }
+
+    footer .cont {
+        background-color: #18243A;
+        height: 180px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+    }
+
+    footer .cood .cood-txt {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 170px;
+        margin-left: 0%;
+        padding: 0;
+    }
+
+    footer .cood .cood-txt h1 {
+        display: flex;
+        color: #E9CF60;
+        font-size: 20px;
+        margin-left: 6%;
+        width: 100%;
+        padding: 0%;
+        font-family: 'police-menu';
+        align-items: center;
+    }
+
+    footer .cood .cood-txt li {
+        list-style: none;
+        padding: 3px;
+        padding-left: 0px;
+    }
+
+    footer .cood .cood-txt .p {
+        margin: 0;
+    }
+
+    footer .cood .cood-txt .p a {
+        margin-left: 0%;
+        padding: 0px;
+        font-size: 18px;
+        text-decoration: none;
+        color: #E9CF60;
+    }
+
+    footer .cont li {
+        padding: 0px;
+        font-size: 18px;
+
+    }
+
+    footer .cont li a {
+        width: fit-content;
+    }
+
+    footer .tel ul li a img {
+        width: 70%;
+        border-radius: 20px;
+    }
+
+    footer .tel ul li {
+        list-style: none;
+        width: 70px;
+        height: 70px;
+    }
+
+    footer .tel ul {
+        display: flex;
+        flex-direction: row;
+        margin-left: 5%;
+        padding: 0;
+    }
+
+    footer .cont .hist {
+        list-style: none;
+        width: 33.3%;
+    }
+
+    footer .cont .help {
+        list-style: none;
+        width: 33.3%;
+    }
+
+    footer .cont .houl {
+        list-style: none;
+        width: 33.3%;
+    }
+
+    footer .cont .help a,
+    footer .cont .hist a,
+    footer .cont .houl a {
+        text-decoration: none;
+        color: #E9CF60;
+        font-family: 'police-txt';
+    }
+
+
+    footer .cont .help h2,
+    footer .cont .hist h2,
+    footer .cont .houl h2 {
+        color: #E9CF60;
+        font-family: 'police-menu', sans-serif;
+        font-size: 20px;
+    }
+
+    footer .cont .help,
+    footer .cont .hist,
+    footer .cont .houl {
+        margin-left: 3%;
+        padding: 0px;
+    }
+}
+
+/*////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*footer version smartphone*/
+@media (max-width:998px) {
+    footer {
+        display: flex;
+        flex-direction: column;
+    }
+
+    footer .cood .cood-txt .p {
+        padding: 0 0 0 0;
+        margin: 1.5%;
+        margin-left: 8%;
+    }
+
+    footer .cood .cood-txt h1 {
+        
+        margin-top: 3%;
+    }
+
+    footer .cood .cood-txt .p li a {
+        font-size: 15px;
+    }
+
+    footer .cont .help h2,
+    footer .cont .hist h2,
+    footer .cont .houl h2 {
+        height: 15px;
+        margin-top: 0;
+        margin-bottom: 12%;
+        font-size: 15px;
+    }
+
+    footer .cont .help li a,
+    footer .cont .hist li a,
+    footer .cont .houl li a {
+        font-size: 15px;
+    }
+
+    .tel ul {
+        display: flex;
+        flex-wrap: wrap;
+        /*gap: 10px;*/
+    }
+
+    .tel ul li a img {
+        width: 25%;
+
+    }
+
+    footer .cont .hist {
+        list-style: none;
+        width: 27.3%;
+    }
+
+    footer .cont .help {
+        list-style: none;
+        width: 26.3%;
+    }
+
+    footer .cont .houl {
+        list-style: none;
+        width: 30.3%;
+    }
+
+    footer .cont .help {
+        margin-left: 2%;
+        padding: 0px;
+    }
+
+    footer .cont .hist {
+        margin-left: 4%;
+
+    }
+
+    footer .cont .houl {
+        margin-left: 2%;
+    }
+
+    footer .cont {
+        height: 170px;
+        align-items: center;
+    }
+}
+
+/*////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*///////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+.headera {
+    background-color: #18243a;
+    height: 150px;
+}
+
+.logoa {
+    position: relative;
+    height: 150px;
+    background-position: center;
+}
+
+.headera .logoa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.headera .logoa h1 a {
+    width: 100%;
+    font-size: 60px;
+    color: #e9cf60;
+    display: flex;
+    font-family: 'police-logo';
+    text-decoration: none;
+    justify-content: center;
+}
+
+.titre1 {
+    height: 300px;
+    background-image: url("images/bannière shop.png");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.titre1 h1 {
+    color: #e9cf60;
+    font-size: 60px;
+    margin: 0;
+}
+
+.titre1 h1 a {
+    text-decoration: none;
+    color: #e9cf60;
+    font-family: 'police-logo';
+}
+
+.titre2 {
+    height: 300px;
+    background-image: url("images/bannière\ QSM.png");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.titre2 h1 {
+    color: #e9cf60;
+    font-size: 60px;
+    margin: 0;
+}
+
+.titre2 h1 a {
+    text-decoration: none;
+    color: #e9cf60;
+    font-family: 'police-logo';
+}
+
+.titre3 {
+    height: 300px;
+    background-image: url("images/bannière\ FAQ.png");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.titre3 h1 {
+    color: #e9cf60;
+    font-size: 60px;
+    margin: 0;
+}
+
+.titre3 h1 a {
+    text-decoration: none;
+    color: #e9cf60;
+    font-family: 'police-logo';
+}
+
+.titre4 {
+    height: 300px;
+    background-image: url("images/bannière\ avis.png");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.titre4 h1 {
+    color: #e9cf60;
+    font-size: 60px;
+    margin: 0;
+}
+
+.titre4 h1 a {
+    text-decoration: none;
+    color: #e9cf60;
+    font-family: 'police-logo';
+}
+
+/*////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*page accueil tel*/
+@media (max-width:998px) {
+    * {
+        margin: 0;
+        padding: 0;
+    }
+
+    .headera {
+        background-color: #18243a;
+        height: 150px;
+    }
+
+    .logoa {
+        position: relative;
+        height: 150px;
+        background-position: center;
+    }
+
+    .headera .logoa h1 {
+        height: 150px;
+        width: 100%;
+        font-size: 60px;
+        color: #e9cf60;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-family: 'police-logo';
+    }
+
+    .titre1 {
+        height: 300px;
+        background-image: url("images/bannière shop.png");
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .titre1 h1 {
+        color: #e9cf60;
+        font-size: 60px;
+        margin: 0;
+        font-family: 'police-logo';
+    }
+
+    .titre1 h1 a {
+        text-decoration: none;
+        color: #e9cf60;
+        font-family: 'police-logo';
+    }
+
+    .titre2 {
+        height: 300px;
+        background-image: url("images/bannière\ QSM.png");
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .titre2 h1 {
+        color: #e9cf60;
+        font-size: 60px;
+        margin: 0;
+    }
+
+    .titre2 h1 a {
+        text-decoration: none;
+        color: #e9cf60;
+        font-family: 'police-logo';
+    }
+
+    .titre3 {
+        height: 300px;
+        background-image: url("images/bannière\ FAQ.png");
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .titre3 h1 {
+        color: #e9cf60;
+        font-size: 60px;
+        margin: 0;
+    }
+
+    .titre3 h1 a {
+        text-decoration: none;
+        color: #e9cf60;
+        font-family: 'police-logo';
+    }
+
+    .titre4 {
+        height: 300px;
+        background-image: url("images/bannière\ avis.png");
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .titre4 h1 {
+        color: #e9cf60;
+        font-size: 60px;
+        margin: 0;
+    }
+
+    .titre4 h1 a {
+        text-decoration: none;
+        color: #e9cf60;
+        font-family: 'police-logo';
+    }
+}
+
+/*////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*page QSM pc*/
+
+.QSM1 {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.QSM1 img {
+    border-radius: 20px;
+    width: 400px;
+    height: 306.67px;
+    margin-left: 20px;
+}
+
+.QSM1 p {
+    font-size: 18px;
+    width: auto;
+    margin-top: 100px;
+    margin-right: 20px;
+    font-family: 'police-txt';
+}
+
+.QSM2 {
+    height: 348.67px;
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    background-color: #19193b;
+}
+
+.QSM2 img {
+    border-radius: 20px;
+    width: 400px;
+    height: 308.67px;
+    margin-right: 20px;
+    margin-top: 20px;
+}
+
+.QSM2 p {
+    font-size: 18px;
+    width: auto;
+    margin-top: 130px;
+    margin-left: 20px;
+    color: #ffffff;
+    font-family: 'police-txt';
+}
+
+.QSM3 {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.QSM3 img {
+    border-radius: 20px;
+    width: 400px;
+    height: 266px;
+    margin-left: 20px;
+}
+
+.QSM3 p {
+    font-size: 18px;
+    width: auto;
+    margin-top: 80px;
+    margin-right: 20px;
+    font-family: 'police-txt';
+}
+
+/*////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*page QSM tel*/
+@media (max-width:998px) {
+    .QSM1 {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .QSM1 img {
+        border-radius: 20px;
+        width: 300px;
+        height: 225.17px;
+        margin-left: 0px;
+        margin-top: 0px;
+    }
+
+    .QSM1 p {
+        font-size: 18px;
+        width: auto;
+        margin-top: 20px;
+        margin-right: 10px;
+        margin-left: 10px;
+        font-family: 'police-txt';
+    }
+
+    .QSM2 {
+        height: auto;
+        margin-top: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        background-color: #19193b;
+    }
+
+    .QSM2 img {
+        border-radius: 20px;
+        width: 300px;
+        height: 240.17px;
+        margin-right: 0px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .QSM2 p {
+        font-size: 18px;
+        width: auto;
+        margin-top: 30px;
+        margin-right: 10px;
+        margin-left: 10px;
+        color: #ffffff;
+        font-family: 'police-txt';
+    }
+
+    .QSM3 {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .QSM3 img {
+        border-radius: 20px;
+        width: 300px;
+        height: 183.33px;
+        margin-left: 0px;
+    }
+
+    .QSM3 p {
+        font-size: 18px;
+        width: auto;
+        margin-top: 20px;
+        margin-right: 10px;
+        margin-left: 10px;
+        font-family: 'police-txt';
+    }
+}
+
+/*////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*page FAQ pc*/
+
+.Q {
+    display: flex;
+    background-color: whitesmoke;
+}
+
+.box1 {
+    width: 150%;
+    height: 40%;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 20px;
+    margin-left: 20px;
+}
+
+
+.box2 {
+    width: 150%;
+    height: 90%;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.box3 {
+    width: 150%;
+    height: 40%;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 20px;
+    margin-right: 20px;
+}
+
+.Q1 {
+    width: 90%;
+    margin: 18px;
+    text-align: justify;
+    font-family: 'police-txt';
+}
+
+.Q2 {
+    width: 90%;
+    margin: 18px;
+    text-align: justify;
+    font-family: 'police-txt';
+}
+
+.Q3 {
+    width: 90%;
+    margin: 18px;
+    text-align: justify;
+    font-family: 'police-txt';
+}
+
+.Q1 p {
+    margin-top: 10px;
+}
+
+.Q2 p {
+    margin-top: 38px;
+}
+
+.Q3 p {
+    margin-top: 63px;
+}
+
+.QQ {
+    display: flex;
+    background-color: whitesmoke;
+}
+
+.box4 {
+    width: 150%;
+    height: 40%;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.box5 {
+    width: 150%;
+    height: 90%;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.box6 {
+    width: 150%;
+    height: 40%;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.Q4 {
+    width: 90%;
+    margin: 18px;
+    text-align: justify;
+    font-family: 'police-txt';
+}
+
+.Q5 {
+    width: 90%;
+    margin: 18px;
+    text-align: justify;
+    font-family: 'police-txt';
+}
+
+.Q6 {
+    width: 90%;
+    margin: 18px;
+    text-align: justify;
+    font-family: 'police-txt';
+}
+
+.Q4 p {
+    margin-top: 40px;
+}
+
+.Q5 p {
+    margin-top: 38px;
+}
+
+.Q6 p {
+    margin-top: 10px;
+}
+
+.box1:hover,
+.box2:hover,
+.box3:hover,
+.box4:hover,
+.box5:hover,
+.box6:hover {
+    background-color: rgb(253, 255, 206);
+    cursor: pointer;
+    transform: scale(1.05);
+   /* position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1.2);
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+
+}
+.box1, .box2, .box3, .box4, .box5, .box6 {
+    width: 300px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;
+    position: relative; /* Position relative par défaut */
+    z-index: 1; /* Pour garder la profondeur initiale */
+}
+/*.Q, .QQ {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}*/
+/*////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*page FAQ tel*/
+@media (max-width:998px) {
+
+
+
+    .Q,
+    .QQ {
+        display: flex;
+        flex-direction: column;
+        background-color: whitesmoke;
+        align-items: center;
+    }
+
+    .box1,
+    .box2,
+    .box3,
+    .box4,
+    .box5,
+    .box6 {
+        width: 80%;
+        height: 40%;
+        background-color: white;
+        border-radius: 20px;
+        margin-top: 20px;
+        margin-left: 0;
+        margin-right: 0;
+
+        .Q1,
+        .Q2,
+        .Q3,
+        .Q4,
+        .Q5,
+        .Q6 {
+            width: 90%;
+            margin: 18px;
+            text-align: justify;
+            font-family: 'police-txt';
+        }
+
+        .Q1 p,
+        .Q2 p,
+        .Q3 p,
+        .Q4 p,
+        .Q5 p,
+        .Q6 p {
+            margin-top: 10px;
+        }
+    }
+}
